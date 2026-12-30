@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Rendered projects & media caches
+*_edit/
+out/
+dist/
+build/
+.remotion/
+*.mp4
+*.mov
+*.mkv
+!demo/*.gif
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.env
